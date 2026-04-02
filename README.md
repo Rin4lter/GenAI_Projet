@@ -1,4 +1,6 @@
-# GenAI Projet
+## Vers la création inconditionnelle de personnages avec DDIM
+
+**GenAI Projet**
 
 **Professeur référent :** SATOUF Arthur 
 
