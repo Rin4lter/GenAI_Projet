@@ -11,4 +11,4 @@ wheels/
 # IDE
 .idea
 /test/
-/models/
+/checkpoints/
