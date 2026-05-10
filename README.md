@@ -17,6 +17,7 @@ ING 3 - Spécialité IA B
 Il s'agit d'un projet de génération inconditionnelle d'avatars d'anime utilisant le modèle DDIM.
 
 La qualité des images générées étant variable, une sélection manuelle des meilleurs résultats a été effectuée.
+
 ![img_00032.png](https://p.inari.site/usr/270/6a00d6e51d724.png) ![img_00132.png](https://p.inari.site/usr/270/6a00d6e5a9d30.png) ![img_00196.png](https://p.inari.site/usr/270/6a00d6e6057a1.png) ![img_00183.png](https://p.inari.site/usr/270/6a00d6e65220e.png) ![img_00167.png](https://p.inari.site/usr/270/6a00d6e7520e9.png) ![img_00097.png](https://p.inari.site/usr/270/6a00d6e7c88a9.png)
 
 ## 2. Dépendances
