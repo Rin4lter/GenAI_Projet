@@ -11,4 +11,5 @@ wheels/
 # IDE
 .idea
 /test/
-/checkpoints/
+*.pth
+*.png
